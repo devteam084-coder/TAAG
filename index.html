@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang='en'>
+<head>
+  <meta charset='utf-8' />
+  <meta name='viewport' content='width=device-width, initial-scale=1.0' />
+  <title>Crypto Wallet Space</title>
+  <link href='styles.css' rel='stylesheet' />
+</head>
+<body>
+  <main class='app'>
+    <header>
+      <h1>Crypto Wallet Space</h1>
+      <p>Pick your wallet and connect.</p>
+    </header>
+
+    <section class='wallet-grid' id='walletGrid'></section>
+
+    <section class='panel'>
+      <h2>Connection</h2>
+      <div class='info'>
+        <p><strong>Selected:</strong> <span id='selectedWalletLabel'>none</span></p>
+        <p><strong>Status:</strong> <span id='connectionStatus'>not connected</span></p>
+        <p><strong>Address:</strong> <span id='address'>-</span></p>
+        <p><strong>Network:</strong> <span id='network'>-</span></p>
+      </div>
+      <div class='actions'>
+        <button id='connectBtn' disabled>Connect</button>
+        <button id='disconnectBtn' disabled>Disconnect</button>
+      </div>
+      <p class='note'>MetaMask/Trust/WalletConnect/Coinbase for EVM, Phantom for Solana.</p>
+    </section>
+  </main>
+
+  <script type='module' src='script.js'></script>
+</body>
+</html>
